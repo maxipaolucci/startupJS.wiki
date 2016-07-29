@@ -30,6 +30,8 @@ FOLLOW THESE STEPS TO SETUP
 
 3.2) Start the server doing: `>npm run start`  (the server runs in port 3030)
 
+3.3) (Optional - Just for testing). Run the tests scripts doing: `>npm run test`  OR  `>npm run test:watch` (to start tests watcher)
+
 
 4) CLIENT SETUP
 ---------------
@@ -47,4 +49,4 @@ from the command line: `>npm install -g webpack-dev-server gulp`
 
 4.4) Navigate to http://localhost:8080
 
-5) (Optional - Just for testing). Run the tests scripts doing: `>gulp test`  OR  `>gulp test:watch`
+4.5) (Optional - Just for testing). Run the tests scripts doing: `>gulp test`  OR  `>gulp test:watch` (to start tests watcher)
